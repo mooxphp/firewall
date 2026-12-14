@@ -19,7 +19,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.0"
+        "moox/core": "5.3.1"
     },
     "autoload": {
         "psr-4": {
@@ -39,7 +39,7 @@
     "minimum-stability": "stable",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.0"
+        "moox/devtools": "5.3.1"
     },
     "config": {
         "allow-plugins": {
